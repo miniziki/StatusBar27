@@ -1,0 +1,4 @@
+.theos/
+packages/
+tests/*.html
+.DS_Store

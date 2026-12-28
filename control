@@ -1,0 +1,10 @@
+Package: com.statusbar27.tweak
+Name: StatusBar27
+Version: 1.1.0
+Architecture: iphoneos-arm64
+Description: iOS 27 style signal, Wi-Fi and battery icons for iOS 18.
+Maintainer: miniziki
+Author: miniziki
+Homepage: https://github.com/miniziki/StatusBar27
+Section: Tweaks
+Depends: firmware (>= 18.0), ellekit | mobilesubstrate, preferenceloader
