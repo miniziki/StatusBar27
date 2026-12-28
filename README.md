@@ -84,3 +84,7 @@ iOS 18 has two sets of status bar classes: `STUIStatusBar*` in SystemStatusUI an
 ## Credits
 
 Class layouts come from [iOS18-Runtime-Headers](https://github.com/qingralf/iOS18-Runtime-Headers). This project is not affiliated with Apple.
+
+## License
+
+[MIT](LICENSE)
