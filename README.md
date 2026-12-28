@@ -6,6 +6,9 @@ StatusBar27 brings the iOS 27 signal, Wi-Fi and battery icons to iOS 18.6 on roo
 
 Tested on an iPhone XS Max with Dopamine.
 
+> [!WARNING]
+> This tweak is vibecoded: the code was written with AI (Claude). It has only been tested on one device, so install it at your own risk and make sure you know how to remove a tweak if SpringBoard crashes.
+
 ## Features
 
 - **Signal:** bold, fully rounded bars
